@@ -254,7 +254,7 @@
     border: 1px solid var(--border);
   }
 
-  /* EXPERIENCE */
+  /* EXPERIENCE & PROJECTS */
   .exp-timeline { margin-top: 3.5rem; display: flex; flex-direction: column; gap: 0; }
   .exp-item {
     display: grid; grid-template-columns: 160px 1fr;
@@ -284,6 +284,96 @@
     font-size: 0.72rem; padding: 0.25rem 0.7rem; border-radius: 50px;
     background: var(--pill-bg); color: var(--accent2); border: 1px solid var(--pill-border);
   }
+
+  /* PROJECTS GRID */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3.5rem;
+  }
+  .project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+  }
+  .project-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text);
+  }
+  .project-desc {
+    color: #b0b0cc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  .project-features {
+    list-style: none;
+    margin-bottom: 1.5rem;
+  }
+  .project-features li {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .project-features li::before {
+    content: "•";
+    color: var(--accent2);
+  }
+  .project-link {
+    display: inline-block;
+    font-size: 0.9rem;
+    color: var(--accent3);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .project-link:hover {
+    color: var(--text);
+  }
+
+  /* CERTIFICATIONS */
+  .certs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.2rem;
+    margin-top: 3.5rem;
+  }
+  .cert-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .cert-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+  }
+  .cert-info h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+  }
+  .cert-info p {
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+
 
   /* EDUCATION */
   .edu-grid {
@@ -386,6 +476,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#education">Education</a></li>
   </ul>
   <a href="mailto:vgltpt@gmail.com" class="nav-cta">Let's Talk →</a>
@@ -410,7 +501,7 @@
       Passionate about combining frontend elegance with backend power — and leveraging AI to supercharge productivity.
     </p>
     <div class="hero-actions">
-      <a href="#experience" class="btn-primary">View My Work</a>
+      <a href="#projects" class="btn-primary">View My Work</a>
       <a href="mailto:vgltpt@gmail.com" class="btn-outline">Get In Touch</a>
     </div>
     <div class="scroll-hint">
@@ -423,8 +514,8 @@
 <!-- STATS BAR -->
 <div class="stats-bar">
   <div class="stat">
-    <div class="stat-num">1+</div>
-    <div class="stat-label">Internship</div>
+    <div class="stat-num">2</div>
+    <div class="stat-label">Internships</div>
   </div>
   <div class="stat">
     <div class="stat-num">5+</div>
@@ -495,8 +586,8 @@
         <div class="info-icon">🔍</div>
         <div>
           <div class="info-label">Current Focus</div>
-          <div class="info-val">Full Stack Internship @ Aenexz Tech</div>
-          <div style="color:var(--muted);font-size:0.85rem;margin-top:0.2rem;">Building responsive web apps since May 2026</div>
+          <div class="info-val">Web Development Intern @ Unified Mentor</div>
+          <div style="color:var(--muted);font-size:0.85rem;margin-top:0.2rem;">Building responsive web apps</div>
         </div>
       </div>
       <div class="about-info-item">
@@ -539,8 +630,8 @@
       <div class="skill-tags">
         <span class="skill-tag">Python</span>
         <span class="skill-tag">Database Management</span>
+        <span class="skill-tag">MongoDB</span>
         <span class="skill-tag">APIs</span>
-        <span class="skill-tag">Server-side Logic</span>
       </div>
     </div>
     <div class="skill-card">
@@ -550,8 +641,8 @@
       </div>
       <div class="skill-tags">
         <span class="skill-tag">AI Tools Integration</span>
-        <span class="skill-tag">Workflow Automation</span>
-        <span class="skill-tag">Productivity AI</span>
+        <span class="skill-tag">Gemini AI</span>
+        <span class="skill-tag">Claude</span>
         <span class="skill-tag">Prompt Engineering</span>
       </div>
     </div>
@@ -562,9 +653,9 @@
       </div>
       <div class="skill-tags">
         <span class="skill-tag">Problem Solving</span>
-        <span class="skill-tag">Web App Development</span>
+        <span class="skill-tag">Web Engineering</span>
         <span class="skill-tag">UX Thinking</span>
-        <span class="skill-tag">Version Control</span>
+        <span class="skill-tag">Debugging</span>
       </div>
     </div>
   </div>
@@ -574,26 +665,105 @@
 <section id="experience">
   <span class="section-tag">Experience</span>
   <h2 class="section-title">Where I've built<br>real things.</h2>
-  <p class="section-sub">Hands-on experience working on web projects in a professional environment.</p>
+  <p class="section-sub">Hands-on experience working on web projects in professional environments.</p>
 
   <div class="exp-timeline">
+      <div class="exp-item">
+      <div class="exp-date">Jul 2026<br>Present</div>
+      <div class="exp-dot"></div>
+      <div class="exp-content">
+        <div class="exp-company">Unified Mentor Private Limited</div>
+        <div class="exp-role">Web Development Intern</div>
+        <p class="exp-desc">
+          Currently undertaking a 3-month internship focused on applying technical skills to build real-world web projects. Developing capabilities in front-end development, visual web development, and expanding overall web development proficiency.
+        </p>
+        <div class="exp-tags">
+          <span class="exp-tag">Web Development</span>
+          <span class="exp-tag">Front-End Development</span>
+          <span class="exp-tag">Visual Web Developer</span>
+        </div>
+      </div>
+    </div>
     <div class="exp-item">
-      <div class="exp-date">May 2026<br>Present</div>
+      <div class="exp-date">May 2026<br>Jun 2026</div>
       <div class="exp-dot"></div>
       <div class="exp-content">
         <div class="exp-company">Aenexz Tech Private Limited</div>
-        <div class="exp-role">Full Stack Development Intern</div>
+        <div class="exp-role">Student Intern</div>
         <p class="exp-desc">
-          Completed a hands-on internship working on real frontend and backend web development projects. Built responsive websites, managed databases, and developed user-friendly applications. Also integrated AI tools to improve development workflow and boost team productivity throughout the project lifecycle.
+          Successfully completed an internship strengthening technical skills through real-world web development tasks. Contributed to responsive and user-friendly web applications, enhancing knowledge in HTML, CSS, JavaScript, responsive design, and problem-solving.
         </p>
         <div class="exp-tags">
-          <span class="exp-tag">HTML</span>
-          <span class="exp-tag">CSS</span>
+          <span class="exp-tag">HTML/CSS</span>
           <span class="exp-tag">JavaScript</span>
-          <span class="exp-tag">Python</span>
-          <span class="exp-tag">AI Tools</span>
-          <span class="exp-tag">Database</span>
+          <span class="exp-tag">Responsive Design</span>
+          <span class="exp-tag">Web Engineering</span>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" style="background:var(--bg2);">
+  <span class="section-tag">Projects</span>
+  <h2 class="section-title">Featured<br>Work.</h2>
+  <p class="section-sub">Recent projects demonstrating my skills in web development and AI integration.</p>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3 class="project-title">MindTrack 🚀</h3>
+      <p class="project-desc">
+        A platform designed to help students track, visualize, and improve their daily habits and mental health to tackle academic workload challenges.
+      </p>
+      <ul class="project-features">
+        <li><strong>Daily Check-Ins:</strong> Dashboard to log mood, stress, motivation, sleep, and study hours.</li>
+        <li><strong>Burnout Risk Score:</strong> Algorithm calculating risk to catch exhaustion early.</li>
+        <li><strong>Analytics & Trends:</strong> Clean visualizations mapping time allocation and mood/stress trends.</li>
+        <li><strong>AI Counselor Insights:</strong> Integrated Google's Gemini AI for personalized well-being recommendations.</li>
+      </ul>
+      <a href="https://lnkd.in/gvZ2TdT7" target="_blank" class="project-link">View Project →</a>
+    </div>
+    <div class="project-card">
+      <h3 class="project-title">Healthcare Portal 🏥</h3>
+      <p class="project-desc">
+        A comprehensive healthcare website developed to streamline patient services and provide accessible medical information online.
+      </p>
+      <ul class="project-features">
+        <li><strong>Patient Dashboard:</strong> Secure login for users to manage appointments and view health records.</li>
+        <li><strong>Resource Directory:</strong> Easy-to-navigate directory of medical services and practitioners.</li>
+        <li><strong>Responsive Design:</strong> Fully optimized for seamless use across desktop and mobile devices.</li>
+      </ul>
+      <!-- <a href="#" target="_blank" class="project-link">View Project →</a> -->
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <span class="section-tag">Certifications</span>
+  <h2 class="section-title">Continuous<br>Learning.</h2>
+  
+  <div class="certs-grid">
+    <div class="cert-card">
+      <div class="cert-icon">🍃</div>
+      <div class="cert-info">
+        <h3>MongoDB</h3>
+        <p>Unstop · Issued Jul 2026</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🤖</div>
+      <div class="cert-info">
+        <h3>Claude Platform 101</h3>
+        <p>Anthropic · Issued Jul 2026</p>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">💻</div>
+      <div class="cert-info">
+        <h3>Claude Code 101</h3>
+        <p>Anthropic · Issued Jul 2026</p>
       </div>
     </div>
   </div>
@@ -609,7 +779,7 @@
     <div class="edu-card">
       <div class="edu-school">The Apollo University</div>
       <div class="edu-degree">B.Tech – Artificial Intelligence</div>
-      <div class="edu-year">Sep 2024 – Sep 2028 (Current)</div>
+      <div class="edu-year">Sep 2024 – Sep 2028 (3rd Year)</div>
       <span class="edu-badge">🎓 Currently Enrolled</span>
     </div>
     <div class="edu-card">
